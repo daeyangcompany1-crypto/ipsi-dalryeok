@@ -1,7 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { DM_Sans, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/shared/ThemeProvider";
@@ -24,18 +24,15 @@ const geistMono = Geist_Mono({
 });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("Metadata");
   return {
     title: {
-      template: "%s | SaaS Starter Kit",
-      default: t("title"),
+      template: "%s | 입시달력",
+      default: "입시달력 — 우리 아이 맞춤 입시 일정",
     },
-    description: t("description"),
+    description: "중1~고2 학부모를 위한 맞춤 입시 일정 관리 서비스. 수능, 모의고사, 수시·정시, 고입 일정을 한눈에.",
     metadataBase: new URL(
       process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"
     ),
-    authors: [{ name: "FreAiner", url: "mailto:contact@fre-ainer.com" }],
-    creator: "FreAiner",
   };
 }
 
@@ -64,7 +61,7 @@ export default async function LocaleLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "Global SaaS Starter Kit",
+              name: "입시달력",
               url: process.env.NEXT_PUBLIC_APP_URL || "https://your-domain.com",
             }),
           }}
@@ -75,7 +72,7 @@ export default async function LocaleLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Global SaaS Starter Kit",
+              name: "입시달력",
               url: process.env.NEXT_PUBLIC_APP_URL || "https://your-domain.com",
               logo: `${process.env.NEXT_PUBLIC_APP_URL || "https://your-domain.com"}/og-image.png`,
             }),
@@ -88,8 +85,8 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider
             attribute="data-theme"
-            defaultTheme="fireship"
-            themes={["fireship", "fireship-light"]}
+            defaultTheme="ipsi"
+            themes={["ipsi", "fireship", "fireship-light"]}
             enableSystem={false}
             disableTransitionOnChange
           >

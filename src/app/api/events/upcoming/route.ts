@@ -1,7 +1,10 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/utils/supabase/server";
 
-export async function GET() {
+export async function GET(request: Request) {
+  const { searchParams } = new URL(request.url);
+  const limit = Math.min(parseInt(searchParams.get("limit") || "6"), 50);
+
   const supabase = await createClient();
   const today = new Date().toISOString().split("T")[0];
 
@@ -12,7 +15,7 @@ export async function GET() {
     .eq("is_premium", false)
     .gte("event_date", today)
     .order("event_date", { ascending: true })
-    .limit(6);
+    .limit(limit);
 
   if (error) {
     return NextResponse.json({ events: [] }, { status: 500 });

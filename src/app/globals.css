@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
 @plugin "daisyui" {
-  themes: fireship --default, fireship-light;
+  themes: ipsi --default, fireship, fireship-light;
 }
 
 
@@ -10,7 +10,79 @@
    FireShip DaisyUI Custom Themes
    ======================================== */
 
-/* Dark Theme (기본) - DataFast 스타일 */
+/* 입시달력 Light Theme — Toss-inspired clean & trustworthy */
+[data-theme="ipsi"] {
+  --color-base-100: #ffffff;
+  --color-base-200: #f7f8fa;
+  --color-base-300: #eef0f4;
+  --color-base-content: #191f28;
+
+  --color-primary: #3182f6;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #e8f3ff;
+  --color-secondary-content: #3182f6;
+
+  --color-accent: #00c471;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #e5e8eb;
+  --color-neutral-content: #8b95a1;
+
+  --color-info: #3182f6;
+  --color-info-content: #ffffff;
+  --color-success: #00c471;
+  --color-success-content: #ffffff;
+  --color-warning: #f59e0b;
+  --color-warning-content: #ffffff;
+  --color-error: #f04452;
+  --color-error-content: #ffffff;
+
+  --rounded-box: 1rem;
+  --rounded-btn: 0.75rem;
+  --rounded-badge: 9999px;
+  --animation-btn: 0.15s;
+  --animation-input: 0.15s;
+  --btn-focus-scale: 0.98;
+  --border-btn: 1px;
+  --tab-border: 1px;
+  --tab-radius: 0.5rem;
+
+  /* shadcn 호환 매핑 */
+  --background: #ffffff;
+  --foreground: #191f28;
+  --card: #ffffff;
+  --card-foreground: #191f28;
+  --popover: #ffffff;
+  --popover-foreground: #191f28;
+  --primary: #3182f6;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f8fa;
+  --secondary-foreground: #191f28;
+  --muted: #f7f8fa;
+  --muted-foreground: #8b95a1;
+  --accent: #f7f8fa;
+  --accent-foreground: #191f28;
+  --destructive: #f04452;
+  --border: #e5e8eb;
+  --input: #e5e8eb;
+  --ring: #3182f6;
+  --chart-1: #3182f6;
+  --chart-2: #00c471;
+  --chart-3: #f59e0b;
+  --chart-4: #8b95a1;
+  --chart-5: #f04452;
+  --sidebar: #f7f8fa;
+  --sidebar-foreground: #191f28;
+  --sidebar-primary: #3182f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eef0f4;
+  --sidebar-accent-foreground: #191f28;
+  --sidebar-border: #e5e8eb;
+  --sidebar-ring: #3182f6;
+}
+
+/* Dark Theme - DataFast 스타일 */
 [data-theme="fireship"] {
   --color-base-100: #111111;
   --color-base-200: #1a1a1a;
