@@ -317,6 +317,7 @@
       "confirmLabel": "Confirm New Password",
       "updateButton": "Update Password"
     },
+    "demoModeMessage": "Demo mode: Settings cannot be changed.",
     "danger": {
       "title": "Danger Zone",
       "description": "Irreversible actions",

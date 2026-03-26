@@ -313,6 +313,7 @@
       "confirmLabel": "새 비밀번호 확인",
       "updateButton": "비밀번호 업데이트"
     },
+    "demoModeMessage": "데모 모드: 설정을 변경할 수 없습니다.",
     "danger": {
       "title": "위험 구역",
       "description": "되돌릴 수 없는 작업입니다",
