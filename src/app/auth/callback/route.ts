@@ -16,7 +16,7 @@ export async function GET(request: Request) {
   const locale = (localeCookie || routing.defaultLocale) as "en" | "ko";
 
   // if "next" is in param, use it as the redirect URL
-  const next = searchParams.get("next") ?? "/dashboard";
+  const next = searchParams.get("next") ?? "/home";
 
   // Ensure the redirect path is localized
   const localizedNext = `/${locale}${next.startsWith("/") ? next : `/${next}`}`;

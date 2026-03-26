@@ -9,7 +9,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Header } from "@/components/shared/Header";
 import { Link } from "@/i18n/routing";
 import {
   CalendarDays,
@@ -46,13 +45,21 @@ export default async function EventDetailPage({
   })();
 
   return (
-    <div className="min-h-screen bg-base-100">
-      <Header />
-      <main className="container mx-auto px-4 py-8 max-w-2xl">
+    <div className="min-h-screen bg-[#f7f8fa]">
+      {/* 헤더 */}
+      <header className="sticky top-0 z-50 bg-white border-b border-[#f2f3f5]">
+        <div className="container mx-auto px-6 h-14 flex items-center justify-between max-w-2xl">
+          <Link href="/home" className="flex items-center gap-2">
+            <CalendarDays className="h-5 w-5 text-[#3182f6]" />
+            <span className="font-bold text-[#333d4b]">입시달력</span>
+          </Link>
+        </div>
+      </header>
+      <main className="container mx-auto px-6 py-6 max-w-2xl">
         {/* 뒤로가기 */}
         <Link
           href="/home"
-          className="inline-flex items-center gap-1 text-base-content/60 hover:text-base-content mb-6 transition-colors"
+          className="inline-flex items-center gap-1 text-[#8b95a1] hover:text-[#333d4b] mb-6 text-sm font-medium transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />
           돌아가기

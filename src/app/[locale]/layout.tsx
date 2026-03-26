@@ -81,6 +81,7 @@ export default async function LocaleLayout({
       </head>
       <body
         className={`${dmSans.variable} ${geistMono.variable} font-sans antialiased`}
+        suppressHydrationWarning={true}
       >
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider
